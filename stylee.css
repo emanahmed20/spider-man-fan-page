@@ -127,6 +127,75 @@ body.bg-dark {
 
 /* end allies */
 
+
+/* start nav */
+.site-nav {
+    background-color: rgba(11, 16, 32, 0.96);
+    border-bottom: 3px solid var(--spider-red-light);
+}
+
+.site-nav .navbar-brand {
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.site-nav .navbar-brand:hover,
+.site-nav .nav-link:hover {
+    color: var(--spider-red-light);
+}
+
+.site-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    letter-spacing: 0.5px;
+}
+
+/* end nav */
+
+/* start contact */
+.contact-home {
+    background: linear-gradient(180deg, rgba(20, 48, 107, 0.35), rgba(11, 16, 32, 0.9));
+}
+
+.contact-form {
+    max-width: 560px;
+}
+
+.contact-form label {
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.contact-form .form-control {
+    background-color: #ffffff;
+    border: 2px solid var(--spider-blue-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--spider-red-light);
+    box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.25);
+}
+
+.btn-send {
+    background-color: var(--spider-red-light);
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 10px 44px;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-send:hover {
+    background-color: var(--spider-red);
+    color: #ffffff;
+}
+
+/* end contact */
+
 /* start table */
 .table {
     border-color: var(--spider-blue-light);
