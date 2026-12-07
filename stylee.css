@@ -31,6 +31,14 @@ body.bg-dark {
     margin: auto;
 }
 
+.header-home {
+    position: relative;
+}
+
+.header-home .container {
+    position: static;
+}
+
 .header-home h2 {
     background-color: rgba(198, 40, 40, 0.92);
     color: #ffffff;
@@ -43,6 +51,19 @@ body.bg-dark {
     border-radius: 21px;
     font-size: 36px;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* desktop: pin the quote card next to Spider-Man, tracking the hero image */
+@media (min-width: 992px) {
+    .header-home h2 {
+        position: absolute;
+        right: 53%;
+        top: 95px;
+        width: 400px;
+        margin: 0;
+        font-size: 34px;
+        padding: 26px 30px 26px 34px;
+    }
 }
 
 @media (max-width: 767px) {
