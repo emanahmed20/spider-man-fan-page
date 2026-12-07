@@ -38,7 +38,6 @@ body.bg-dark {
 .header-home .container {
     position: static;
 }
-
 /* Bootstrap grid columns are position: relative, which would make the quote
    card anchor to its 570px column instead of the full-width hero. */
 .header-home .row,
@@ -82,10 +81,17 @@ body.bg-dark {
 
 /* end header */
 
+
+
 /* start scenes */
 .touch-home {
     padding-bottom: 3rem;
-    background: linear-gradient(180deg, var(--spider-red) 0%, var(--spider-blue) 100%);
+    background-image: linear-gradient(rgba(94, 158, 160, 0.86), rgba(94, 158, 160, 0.86)), url(images/spider-banner.jpg);
+    background-size: cover, cover;
+    background-position: center, center;
+    background-repeat: no-repeat;
+    clip-path: polygon(0 2.5%, 100% 0, 100% 97.5%, 0 100%);
+    padding-top: 2.5rem;
 }
 
 .touch-home h4 {
