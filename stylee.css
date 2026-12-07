@@ -1,0 +1,133 @@
+:root {
+    --spider-red: #c62828;
+    --spider-red-light: #e53935;
+    --spider-blue: #14306b;
+    --spider-blue-light: #1e4fa3;
+    --ink: #0b1020;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body.bg-dark {
+    background-color: var(--ink) !important;
+}
+
+/*  start header */
+.header-home {
+    background-image: linear-gradient(rgba(11, 16, 32, 0.15), rgba(11, 16, 32, 0.55)), url(images/hero-bg.jpg);
+    background-size: cover;
+    height: 550px;
+    background-position: top right;
+}
+
+.n {
+    width: 30%;
+    height: 5px;
+    background-color: var(--spider-red-light);
+    border: none;
+    margin: auto;
+}
+
+.header-home h2 {
+    background-color: rgba(198, 40, 40, 0.92);
+    color: #ffffff;
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    padding: 30px;
+    padding-left: 50px;
+    line-height: 1.5;
+    border-radius: 21px;
+    font-size: 36px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 767px) {
+    .header-home {
+        background-position: right;
+        font-size: small;
+    }
+}
+
+/* end header */
+
+/* start scenes */
+.touch-home {
+    padding-bottom: 3rem;
+    background: linear-gradient(180deg, var(--spider-red) 0%, var(--spider-blue) 100%);
+}
+
+.touch-home h4 {
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.touch-home .bg-light {
+    border-top: 4px solid var(--spider-red-light);
+}
+
+/* end scenes */
+
+/* start allies */
+.about-home h4 {
+    letter-spacing: 0.5px;
+}
+
+.about-home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+    object-fit: cover;
+    border: 4px solid var(--spider-red-light);
+}
+
+.about-home p {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* end allies */
+
+/* start table */
+.table {
+    border-color: var(--spider-blue-light);
+}
+
+.table caption {
+    caption-side: bottom;
+    padding-top: 0.75rem;
+    color: #9fb0cc;
+}
+
+/* end table */
+
+/* start footer */
+.footer-home {
+    background-color: var(--spider-blue);
+    color: #ffffff;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    border-radius: 170px 170px 0px 0px;
+    border-top: 6px solid var(--spider-red-light);
+}
+
+.footer-home h2 {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.footer-home h4 {
+    color: #ff8a80;
+}
+
+.footer-home a:hover {
+    color: #ff8a80;
+    text-decoration: none;
+}
+
+/* end footer */
