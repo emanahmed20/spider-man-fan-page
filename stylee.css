@@ -63,12 +63,22 @@ body.bg-dark {
 @media (min-width: 992px) {
     .header-home h2 {
         position: absolute;
-        right: 55%;
+        right: 60%;
         top: 110px;
         width: 400px;
         margin: 0;
         font-size: 34px;
         padding: 26px 30px 26px 34px;
+    }
+}
+
+/* phones and small tablets: drop the quote card below his head so his mask stays visible */
+@media (max-width: 991px) {
+    .header-home h2 {
+        margin-top: 320px;
+        width: 86%;
+        font-size: 24px;
+        padding: 22px 24px;
     }
 }
 
