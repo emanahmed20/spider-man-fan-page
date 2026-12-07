@@ -63,8 +63,8 @@ body.bg-dark {
 @media (min-width: 992px) {
     .header-home h2 {
         position: absolute;
-        right: 53%;
-        top: 95px;
+        right: 55%;
+        top: 110px;
         width: 400px;
         margin: 0;
         font-size: 34px;
