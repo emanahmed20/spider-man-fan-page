@@ -39,6 +39,13 @@ body.bg-dark {
     position: static;
 }
 
+/* Bootstrap grid columns are position: relative, which would make the quote
+   card anchor to its 570px column instead of the full-width hero. */
+.header-home .row,
+.header-home .row > [class*="col-"] {
+    position: static;
+}
+
 .header-home h2 {
     background-color: rgba(198, 40, 40, 0.92);
     color: #ffffff;
