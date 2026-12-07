@@ -77,8 +77,8 @@ body.bg-dark {
 }
 
 .about-home img {
-    width: 150px;
-    height: 150px;
+    width: 150px !important;
+    height: 150px !important;
     border-radius: 50%;
     display: block;
     margin: auto;
